@@ -1,0 +1,7 @@
+id,nombre,email,status,departamento
+1,Ana,ana@demo.com,Activo,Ingenieria
+2,Luis,luis@demo.com,Inactivo,Ventas
+3,Bea,bea@demo.com,Activo,Marketing
+4,Carlos,carlos@demo.com,Activo,Ventas
+5,Dani,dani@demo.com,Activo,Ingenieria
+6,Eva,eva@demo.com,Permiso,Ingenieria

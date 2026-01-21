@@ -1,0 +1,6 @@
+id,monto,tipo,pais
+tx1,500,compra,ar
+tx2,1200,compra,mx
+tx3,100,transferencia_internacional,us
+tx4,5000,retiro,br
+tx5,10,compra,ar
